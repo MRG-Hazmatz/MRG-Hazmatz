@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 90" width="1140" height="90">
+<style>@keyframes run{to{stroke-dashoffset:-104}}@keyframes nudge{50%{transform:translateX(14px)}}.a{animation:run 2s linear infinite}.b{animation:nudge 1.8s ease infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect rx="12" width="1140" height="90" fill="#78ffb3"/><g font-family="monospace" font-weight="bold" fill="#022b1b"><text x="36" y="56" font-size="31">&gt;_  LAUNCH INTERACTIVE TERMINAL</text><path class="a" d="M670 45h350" stroke="#0d6641" stroke-width="3" stroke-dasharray="14 12"/><path class="b" d="M1040 45h58m-22 -22 22 22 -22 22" stroke="#022b1b" fill="none" stroke-width="6"/></g></svg>
