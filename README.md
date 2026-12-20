@@ -1,12 +1,6 @@
-<img src="./signal.svg" width="100%" alt="Haz — Cybersecurity, GRC and privacy engineering" />
+<a href="https://mrg-hazmatz.github.io/MRG-Hazmatz/"><img src="./signal.svg" width="100%" alt="Haz — Cybersecurity, GRC and privacy engineering" /></a>
 
-<p align="center"><a href="https://mrg-hazmatz.github.io/MRG-Hazmatz/"><img src="./launch.svg" alt="Launch Terminal" width="49%" /></a> <a href="https://mrg-hazmatz.github.io/MRG-Hazmatz/cv.html"><img src="./cv.svg" alt="Open Europass CV" width="49%" /></a>
-<br />
-<a href="https://www.linkedin.com/in/hrithik-rayapati/"><img src="./linkedin.svg" alt="LinkedIn" width="23%" /></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hrithikrayapati2004%40gmail.com"><img src="./gmail.svg" alt="Gmail" width="23%" /></a></p>
-
-<p align="center"><a href="mailto:hrithikrayapati2004@gmail.com">hrithikrayapati2004@gmail.com</a></p>
-
-<p align="center"><a href="#my-latest-security-projects">Latest security projects</a> &nbsp; / &nbsp; <a href="#tech-stack">Tech stack</a> &nbsp; / &nbsp; <a href="#outside-security">Side projects</a></p>
+<p align="center"><a href="https://mrg-hazmatz.github.io/MRG-Hazmatz/">Launch Terminal ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hrithik-rayapati/"><img src="./linkedin.svg" width="106" align="absmiddle" alt="LinkedIn" /></a> &nbsp; <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hrithikrayapati2004%40gmail.com"><img src="./gmail.svg" width="106" align="absmiddle" alt="Gmail" /></a></p>
 
 # Hi, I’m Haz.
 
