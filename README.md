@@ -1,6 +1,8 @@
 <a href="https://mrg-hazmatz.github.io/MRG-Hazmatz/"><img src="./signal.svg" width="100%" alt="Haz — Cybersecurity, GRC and privacy engineering" /></a>
 
-<p align="center"><a href="https://mrg-hazmatz.github.io/MRG-Hazmatz/">Launch Terminal ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hrithik-rayapati/"><img src="./linkedin.svg" width="106" align="absmiddle" alt="LinkedIn" /></a> &nbsp; <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hrithikrayapati2004%40gmail.com"><img src="./gmail.svg" width="106" align="absmiddle" alt="Gmail" /></a></p>
+<a href="https://mrg-hazmatz.github.io/MRG-Hazmatz/"><img src="./launch.svg" width="100%" alt="Launch Terminal" /></a>
+
+<p align="center"><a href="https://www.linkedin.com/in/hrithik-rayapati/"><img src="./linkedin.svg" width="106" align="absmiddle" alt="LinkedIn" /></a> &nbsp; <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hrithikrayapati2004%40gmail.com"><img src="./gmail.svg" width="106" align="absmiddle" alt="Gmail" /></a></p>
 
 # Hi, I’m Haz.
 
