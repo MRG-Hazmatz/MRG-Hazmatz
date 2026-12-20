@@ -84,7 +84,7 @@ $('#progress').textContent=seen.size===7?'TRACE COMPLETE ✓':seen.size+' / 7 EX
 $('#counter').textContent='0'+(stopId+1)+' / 07'
 $('#beam').setAttribute('d',stopId===6?'M50 39a12 12 0 1 1 -.1 0':'M50 51L'+x+' '+y)
 document.querySelectorAll('[data-stop]').forEach((b,j)=>{b.setAttribute('aria-pressed',j===stopId);b.classList.toggle('seen',seen.has(j))})
-$('#record').innerHTML='<div class="reveal"><small>'+when+'</small><h2>'+title+'</h2><b>'+hook+'</b><p>'+body+'</p>'+(name==='Reliance'?detail:'<p>'+detail+'</p>')+(name==='Research'?preview()+'<button data-key="research">Explore research ↗</button>':name==='Training'?'<button data-key="credentials">Trophy cabinet ↗</button> ':'')+(name==='Privacy'?'<div class="coin">Your answer <button data-flip="Yes">Yes</button> <button data-flip="No">No</button> <output></output></div>':'')+(target?'<button class="jump" data-key="'+target+'">'+label+' ↗</button>':'')+'</div>'
+$('#record').innerHTML='<div class="reveal"><small>'+when+'</small><h2>'+title+'</h2><b>'+hook+'</b><p>'+body+'</p>'+(name==='Reliance'?detail:'<p>'+detail+'</p>')+(name==='Research'?preview()+'<button class="jump" data-key="research">Explore research ↗</button>':name==='Training'?'<button data-key="credentials">Trophy cabinet ↗</button> ':'')+(name==='Privacy'?'<div class="coin">Your answer <button data-flip="Yes">Yes</button> <button data-flip="No">No</button> <output></output></div>':'')+(target?'<button class="jump" data-key="'+target+'">'+label+' ↗</button>':'')+'</div>'
 }
 document.addEventListener('click',e=>{
 let d=e.target.dataset
